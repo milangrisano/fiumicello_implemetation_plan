@@ -27,7 +27,7 @@ He investigado el código sin realizar ninguna modificación, tal como lo solici
   Como la aplicación Frontend (Flutter) no sabe cuál es el restaurante del usuario actual, el desarrollador que hizo floor_plan_page.dart optó por usar ese "parche" de pedir siempre .first.id. Al ser Administrador (que probablemente tiene acceso a múltiples restaurantes o a ninguno por defecto), esto rompe el flujo porque esa pantalla no te pregunta de qué restaurante quieres ver las mesas.
 
   ¿Cómo deberíamos solucionarlo cuando estés listo para aplicar cambios?
-  
+
    1. En el Backend: Modificar auth.service.ts para que al iniciar sesión, se incluya el restaurantId (si el usuario tiene uno).
    2. En el Frontend (floor_plan_page.dart): 
       - Si el usuario es un "Mesero/Cajero", debe cargar directamente las mesas de su restaurante asignado (leyéndolo de su perfil de usuario).
