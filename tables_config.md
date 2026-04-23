@@ -41,4 +41,4 @@ He investigado el código sin realizar ninguna modificación, tal como lo solici
   Verificar que el usuario guest sea reenviado directamente a la guest_page si eres usuario guest no puedes acceder a ninguna pagina, solo los usuarios con otro rol pertenecen al crew del restaurante es decir forman parte de la empresa y estos podran entrar a las diferentes paginas segun sea configurado en el user services que es la pagina donde se le entrega los permisos a todos los usuarios, se convierte a un usuario guest que se registra en el landing_page como usuario guest, se modifica a un rol para que pertenece al equipo de un restaurante se le asigna un rol y se le asigna a cuales pantallas puede acceder (se le ocultan los botones bajo esta logica) y cuales puede modificar tambien.
   Te doy un ejemplo de lo que hasta ahora tenemos construido para que generemos una solucion acorde:
 
-    1. Rol de Chef: 
+    1. Rol de Chef: debe aterrizar en la pantalla cocina
